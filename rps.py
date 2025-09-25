@@ -1,5 +1,6 @@
 import random
 
+print("WELCOME TO ROCK PAPER SCISSORS")
 def play():
     choices = ["rock", "paper", "scissors"]
     user = input("Enter rock, paper, or scissors: ").lower()
